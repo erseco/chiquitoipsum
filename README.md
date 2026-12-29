@@ -1,7 +1,8 @@
-# chiquitoipsum.com
+# Chiquito Ipsum
 
-Este repositorio es una copia de seguridad de la excelente web chiquitoipsum.com, que ya no está disponible y que se puede encontrar en la Wayback Machine:  
-https://web.archive.org/web/20241105224859/https://chiquitoipsum.com/
+**[Abrir el generador de Chiquito Ipsum](https://erseco.github.io/chiquitoipsum/)**
+
+Cuando dejó de funcionar la web original, recuperé la [copia del 5 de noviembre de 2024 en Wayback Machine](https://web.archive.org/web/20241105224859/https://chiquitoipsum.com/). Con el visto bueno de Isabel Nieto y Carlos A. Hernández, la mantengo en GitHub Pages sin publicidad y con los créditos originales.
 
 ---
 
